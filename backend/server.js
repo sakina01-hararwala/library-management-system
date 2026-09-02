@@ -32,6 +32,10 @@ const JWT_SECRET = process.env.JWT_SECRET;
 // TEST DATABASE
 // =========================
 
+// =========================
+// TEST DATABASE
+// =========================
+
 app.get("/api/test-db", async (req, res) => {
     try {
         const [rows] = await db.query("SELECT 1");
@@ -41,10 +45,11 @@ app.get("/api/test-db", async (req, res) => {
         });
 
     } catch (error) {
-        console.error(error);
+        console.error("DATABASE ERROR:", error);
 
         res.status(500).json({
-            message: "Database connection failed"
+            message: "Database connection failed",
+            error: error.message
         });
     }
 });
