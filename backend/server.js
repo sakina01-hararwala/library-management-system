@@ -1,6 +1,5 @@
 
 require("dotenv").config();
-
 const express = require("express");
 const cors = require("cors");
 const mysql = require("mysql2/promise");
@@ -148,7 +147,6 @@ app.get(
     }
 );
 
-
 // ADD BOOK
 // Admin only
 app.post(
@@ -204,7 +202,6 @@ app.post(
 
     }
 );
-
 
 // DELETE BOOK
 // Admin only
@@ -273,7 +270,6 @@ app.get(
     }
 );
 
-
 // ADD MEMBER
 // Admin only
 app.post(
@@ -329,7 +325,6 @@ app.post(
 
     }
 );
-
 
 // DELETE MEMBER
 // Admin only
@@ -408,7 +403,6 @@ app.get(
 
     }
 );
-
 
 // ISSUE BOOK
 // Admin only
@@ -527,7 +521,6 @@ app.post(
 
     }
 );
-
 
 // RETURN BOOK
 // Admin only
@@ -777,13 +770,9 @@ app.post(
 // START SERVER
 // =========================
 
-const PORT = 5000;
+const PORT = process.env.PORT || 5000;
 
 app.listen(PORT, () => {
-
-    console.log(
-        `Server running on http://localhost:${PORT}`
-    );
-
+    console.log(`Server running on port ${PORT}`);
 });
 
