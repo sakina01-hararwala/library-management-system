@@ -265,14 +265,12 @@ function Transactions() {
                   </td>
 
                   <td>
-                    
-    {new Date(transaction.date).toLocaleDateString("en-IN", {
-        timeZone: "Asia/Kolkata",
-        day: "2-digit",
-        month: "2-digit",
-        year: "numeric"
-    })}
-
+                    {new Date(transaction.date).toLocaleDateString("en-IN", {
+                      timeZone: "Asia/Kolkata",
+                      day: "2-digit",
+                      month: "2-digit",
+                      year: "numeric"
+                    })}
                   </td>
 
                   <td>

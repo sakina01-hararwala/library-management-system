@@ -3,7 +3,6 @@ import { useState } from "react";
 
 function Login({ onLogin }) {
   const [loginType, setLoginType] = useState("user");
-
   const [isRegister, setIsRegister] = useState(false);
 
   const [name, setName] = useState("");
